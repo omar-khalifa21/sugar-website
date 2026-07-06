@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Sugar Pastry — handcrafted cakes, pastries and sweet moments in Sharm El Sheikh."
+    />
+    <meta name="theme-color" content="#f8dce4" />
+    <meta property="og:title" content="Sugar Pastry | Sharm El Sheikh" />
+    <meta
+      property="og:description"
+      content="Beautifully baked cakes and pastries, made fresh in Sharm El Sheikh."
+    />
+    <meta property="og:image" content="/assets/hero.png" />
+    <title>Sugar Pastry | Sharm El Sheikh</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Italiana&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <a class="brand" href="#top" aria-label="Sugar Pastry home">
+        <span class="brand-mark">S</span>
+        <span class="brand-name">Sugar</span>
+        <span class="brand-subtitle">Pastry · Sharm</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span>
+        <span class="sr-only">Open menu</span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#about">Our story</a>
+        <a href="#favorites">Favorites</a>
+        <a href="#locations">Locations</a>
+        <a class="nav-order" href="tel:+201224246457">Order now</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <img
+          class="hero-image"
+          src="assets/hero.png"
+          alt="An elegant selection of strawberry cakes, tarts, macarons and croissants"
+          fetchpriority="high"
+        />
+        <div class="hero-wash"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Handcrafted in Sharm El Sheikh</p>
+          <h1 id="hero-title">A little more <em>sweetness</em> in every day.</h1>
+          <p class="hero-copy">
+            Fresh pastries, celebration cakes and irresistible little treats —
+            made to turn ordinary moments into lovely ones.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="tel:+201224246457">
+              Call to order
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a
+              class="text-link"
+              href="https://www.instagram.com/sugar_pastry_sharm?igsh=MWZid3BtOHg3b2s1eQ=="
+              target="_blank"
+              rel="noreferrer"
+            >
+              See our creations
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+        <a class="hero-scroll" href="#about" aria-label="Scroll to our story">
+          <span>Discover</span>
+          <span aria-hidden="true">↓</span>
+        </a>
+      </section>
+
+      <div class="ribbon" aria-hidden="true">
+        <div class="ribbon-track">
+          <span>Freshly baked</span><i>✦</i><span>Made with love</span><i>✦</i>
+          <span>Sharm El Sheikh</span><i>✦</i><span>Freshly baked</span><i>✦</i>
+          <span>Made with love</span><i>✦</i><span>Sharm El Sheikh</span><i>✦</i>
+        </div>
+      </div>
+
+      <section class="story section" id="about">
+        <div class="section-number">01</div>
+        <div class="story-heading reveal">
+          <p class="eyebrow">Our sweet philosophy</p>
+          <h2>Made for the moments worth <em>savoring.</em></h2>
+        </div>
+        <div class="story-copy reveal">
+          <p>
+            At Sugar, every treat begins with a simple idea: beautiful things should
+            taste just as wonderful as they look.
+          </p>
+          <p>
+            From the first flaky layer to the final swirl of frosting, our pastries
+            are thoughtfully made for celebrations, catch-ups, gifts — or simply
+            because today deserves cake.
+          </p>
+          <a class="underlined-link" href="mailto:sugar.pastry.sharm@gmail.com">
+            Tell us what you’re dreaming of
+          </a>
+        </div>
+      </section>
+
+      <section class="favorites section" id="favorites" aria-labelledby="favorites-title">
+        <div class="section-intro reveal">
+          <div>
+            <p class="eyebrow">A taste of Sugar</p>
+            <h2 id="favorites-title">Always a good idea.</h2>
+          </div>
+          <p>Made fresh, styled beautifully, and ready to make someone’s day.</p>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card product-card-large reveal">
+            <div class="product-image-wrap">
+              <img
+                src="assets/celebration-cake.png"
+                alt="Pink heart-shaped strawberry celebration cake"
+                loading="lazy"
+              />
+              <span class="product-index">01</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <p class="product-kicker">For your big days</p>
+                <h3>Celebration cakes</h3>
+              </div>
+              <span class="product-arrow" aria-hidden="true">↗</span>
+            </div>
+          </article>
+
+          <article class="product-card product-card-small reveal">
+            <div class="product-image-wrap">
+              <img
+                src="assets/pastries.png"
+                alt="Golden croissants, pain au chocolat and a raspberry Danish"
+                loading="lazy"
+              />
+              <span class="product-index">02</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <p class="product-kicker">For every morning</p>
+                <h3>Fresh pastries</h3>
+              </div>
+              <span class="product-arrow" aria-hidden="true">↗</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="order-note reveal">
+          <span class="order-note-icon" aria-hidden="true">♡</span>
+          <p>
+            Looking for something special?
+            <strong>We’d love to make it for you.</strong>
+          </p>
+          <a href="tel:+201224246457">Call 012 2424 6457 <span>→</span></a>
+        </div>
+      </section>
+
+      <section class="locations section" id="locations" aria-labelledby="locations-title">
+        <div class="locations-heading reveal">
+          <p class="eyebrow">Come say hello</p>
+          <h2 id="locations-title">Find your nearest <em>Sugar.</em></h2>
+          <p>Two lovely corners of Sharm, ready whenever the craving arrives.</p>
+        </div>
+
+        <div class="location-list">
+          <a
+            class="location-card reveal"
+            href="https://www.google.com/maps/search/?api=1&query=El+Sherouk+Centre+Sharm+El+Sheikh"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <span class="location-number">01</span>
+            <div>
+              <p>Sharm El Sheikh</p>
+              <h3>El Sherouk Centre</h3>
+            </div>
+            <span class="location-action">View on map <b aria-hidden="true">↗</b></span>
+          </a>
+
+          <a
+            class="location-card reveal"
+            href="https://www.google.com/maps/search/?api=1&query=Sierra+Mall+Nabq+Sharm+El+Sheikh"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <span class="location-number">02</span>
+            <div>
+              <p>Nabq, Sharm El Sheikh</p>
+              <h3>Sierra Mall</h3>
+            </div>
+            <span class="location-action">View on map <b aria-hidden="true">↗</b></span>
+          </a>
+        </div>
+      </section>
+
+      <section class="contact section" aria-labelledby="contact-title">
+        <div class="contact-inner reveal">
+          <p class="eyebrow">Your sweet moment starts here</p>
+          <h2 id="contact-title">Let’s make life a little <em>sweeter.</em></h2>
+          <p>Order a favorite, plan a celebration, or just say hello.</p>
+          <div class="contact-actions">
+            <a class="button button-light" href="tel:+201224246457">
+              012 2424 6457
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="contact-email" href="mailto:sugar.pastry.sharm@gmail.com">
+              sugar.pastry.sharm@gmail.com
+            </a>
+          </div>
+        </div>
+        <span class="contact-script" aria-hidden="true">Sugar</span>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <span class="brand-mark">S</span>
+        <div>
+          <span class="brand-name">Sugar</span>
+          <span class="brand-subtitle">Pastry · Sharm</span>
+        </div>
+      </div>
+      <p>Made fresh in Sharm El Sheikh.</p>
+      <div class="social-links">
+        <a
+          href="https://www.instagram.com/sugar_pastry_sharm?igsh=MWZid3BtOHg3b2s1eQ=="
+          target="_blank"
+          rel="noreferrer"
+          >Instagram ↗</a
+        >
+        <a
+          href="https://www.tiktok.com/@sugar_pastry_shar?_r=1&_t=ZS-97nylIAbGSK"
+          target="_blank"
+          rel="noreferrer"
+          >TikTok ↗</a
+        >
+      </div>
+      <p class="copyright">© <span id="year"></span> Sugar Pastry</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
